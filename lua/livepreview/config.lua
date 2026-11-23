@@ -38,7 +38,7 @@ M.config = vim.deepcopy(M.default)
 function M.validate(name, value) end
 
 --- Configure live-preview.nvim
---- @param opts Config?
+--- @param opts LivePreviewConfig?
 function M.set(opts)
 	if not opts then
 		return
