@@ -66,7 +66,7 @@ function M.request(client, request)
 		return
 	end
 	local path = request:match("GET ([^%s]+) HTTP/1.1")
-	local path_decoded = path and vim.uri_decode(path) or "/"
+	local path_decoded = path and vim.uri.decode(path) or "/"
 
 	local if_none_match = request:match("If%-None%-Match: ([^\r\n]+)")
 	local accept = request:match("Accept: ([^\r\n]+)") or ""

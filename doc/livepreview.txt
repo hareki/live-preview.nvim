@@ -1,4 +1,4 @@
-*livepreview.txt*             For Nvim >=0.10.1
+*livepreview.txt*             For Nvim >=0.13.0
 
 Author: Phạm Bình An
 Upstream: https://github.com/brianhuster/live-preview.nvim
